@@ -3,3 +3,4 @@
 - 2023-10-28: add opensea metadata fields
 - 2023-11-01: add whitelist merkle verification
 - 2023-11-01: update license headers
+- 2023-11-01: update contract compiler
