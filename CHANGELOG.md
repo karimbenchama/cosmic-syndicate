@@ -1,3 +1,4 @@
 # Changelog
 
 - 2023-10-28: add opensea metadata fields
+- 2023-11-01: add whitelist merkle verification
