@@ -6,3 +6,4 @@
 - 2023-11-01: update contract compiler
 - 2023-11-03: add whitelist merkle verification
 - 2023-11-05: improve error handling in deploy script
+- 2023-11-08: add CI workflow
