@@ -11,3 +11,4 @@
 - 2023-11-10: update README with setup instructions
 - 2023-11-10: document deployment steps
 - 2023-11-11: add batch mint support
+- 2023-11-11: document deployment steps
