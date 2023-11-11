@@ -10,3 +10,4 @@
 - 2023-11-08: style landing page
 - 2023-11-10: update README with setup instructions
 - 2023-11-10: document deployment steps
+- 2023-11-11: add batch mint support
